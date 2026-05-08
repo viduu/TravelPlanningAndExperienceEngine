@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: travel-experience-engine
+    env: docker
+    plan: free
+    region: oregon
+    envVars:
+      - key: GOOGLE_CLOUD_PROJECT
+        sync: false # Set this in Render dashboard
+      - key: GOOGLE_APPLICATION_CREDENTIALS
+        sync: false # Path to service account JSON if needed

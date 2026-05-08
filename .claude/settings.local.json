@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(start http://localhost:5175)",
+      "Bash(python -c \"from core.real_data import get_destination_real_data; d = get_destination_real_data\\('Paris'\\); print\\('Country:', d['country']\\); print\\('Currency:', d['currency']\\); print\\('Venues count:', len\\(d['top_venues']\\)\\); print\\('Wiki places count:', len\\(d['wiki_places']\\)\\); print\\('Sample wiki:', [p for p in d['wiki_places'][:5] if all\\(ord\\(c\\) < 128 for c in p\\)]\\)\")"
+    ]
+  }
+}
